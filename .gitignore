@@ -1,0 +1,30 @@
+# ----------------- PYTHON -----------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ----------------- VIRTUAL ENV -----------------
+venv/
+env/
+ENV/
+.venv/
+
+# ----------------- ENV FILES (IMPORTANT 🔐) -----------------
+.env
+.streamlit/secrets.toml
+
+# ----------------- IDE FILES -----------------
+.vscode/
+.idea/
+
+# ----------------- OS FILES -----------------
+.DS_Store
+Thumbs.db
+
+# ----------------- LOG FILES -----------------
+*.log
+
+# ----------------- TEMP FILES -----------------
+*.tmp
+*.temp
